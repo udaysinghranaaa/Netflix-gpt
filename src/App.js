@@ -1,11 +1,9 @@
-import './App.css';
+// App.js
+import React from 'react';
+import Body from './components/Body';
 
 function App() {
-  return (
-    <div className="text-3xl font-bold text-green-800">
-  Hello Uday lets build netflix gpt 
-    </div>
-  );
+  return <Body />;
 }
 
 export default App;
