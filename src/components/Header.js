@@ -2,7 +2,7 @@ import React from 'react';
 
 const Header = () => {
   return (
-    <div style={styles.header}>
+    <div style={styles.header} z-10>
       <img
         src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"
         alt="Netflix Logo"
